@@ -7,6 +7,7 @@
 | 工具 | 用途 | 文件 |
 | --- | --- | --- |
 | Codex | 约定中文回复风格、改动范围和需要确认的时机 | [全局规则](configs/codex/AGENTS.md) · [使用与回滚](docs/codex-global-rules.md) |
+| Codex · Java | 用 `readable-java` 编写和评审易读、易排查的 Java 业务代码 | [技能](configs/codex/skills/readable-java/SKILL.md) · [安装与验证](docs/readable-java.md) |
 
 ## 添加内容
 
